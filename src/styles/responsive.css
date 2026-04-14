@@ -1,0 +1,50 @@
+/* ✅ MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+  .nav-content {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 10px !important;
+  }
+
+  .nav-left {
+    width: 100% !important;
+    flex-wrap: wrap !important;
+  }
+
+  .nav-right {
+    width: 100% !important;
+    flex-wrap: wrap !important;
+    justify-content: space-between !important;
+  }
+
+  /* SEARCH BAR FIX */
+  input[placeholder="Search..."] {
+    width: 100% !important;
+  }
+
+  /* FEED FIX */
+  .feed {
+    width: 100% !important;
+    padding: 0 10px !important;
+  }
+
+  /* POST CARD */
+  .post-card {
+    width: 100% !important;
+  }
+
+  /* ACTION BUTTONS */
+  .actions {
+    flex-wrap: wrap !important;
+    gap: 10px !important;
+  }
+
+  /* NOTIFICATIONS */
+  .notification-dropdown {
+    width: 90% !important;
+    right: 5% !important;
+  }
+}
